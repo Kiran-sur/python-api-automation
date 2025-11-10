@@ -1,8 +1,25 @@
-def addBookPayload(isbn,name):
-    body = {"name": "Learn Appium Automation with Java", "isbn": isbn, "aisle": "460", "author": name}
-    return body
+import json
 
-
-def deleteBookPayload(bookId):
-    body = {"ID": bookId}
-    return body
+def createJiraIssuePayload(project_key, summary, description, issue_type):
+    payload = {
+        "fields": {
+            "project": {
+                "key": project_key
+            },
+            "summary": summary,
+            "description": {
+                "type": "doc",
+                "version": 1,
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {"type": "text", "text": description}
+                        ]
+                    }
+                ]
+            },
+            "issuetype": {"name": issue_type},
+        }
+    }
+    return payload
