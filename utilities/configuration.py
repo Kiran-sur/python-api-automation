@@ -26,8 +26,5 @@ def getjiradomain():
         domain = config['JIRA']['JIRA_DOMAIN']
         return domain
 
-def jiraIssueID(issueID: str):
-        return issueID
-
 
 
