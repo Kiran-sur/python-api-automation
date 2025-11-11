@@ -2,7 +2,6 @@
 import json
 from behave import given, when, then
 import requests
-from utilities.configuration import  jiraIssueID
 from utilities.payload import createJiraIssuePayload
 import logging
 from utilities.requestDetails import createJiraRequest
